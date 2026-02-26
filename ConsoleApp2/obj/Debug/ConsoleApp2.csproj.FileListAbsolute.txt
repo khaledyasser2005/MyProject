@@ -1,0 +1,7 @@
+E:\Computer Science\DEPI\c#\IDE\ConsoleApp2\bin\Debug\ConsoleApp2.exe.config
+E:\Computer Science\DEPI\c#\IDE\ConsoleApp2\bin\Debug\ConsoleApp2.exe
+E:\Computer Science\DEPI\c#\IDE\ConsoleApp2\bin\Debug\ConsoleApp2.pdb
+E:\Computer Science\DEPI\c#\IDE\ConsoleApp2\obj\Debug\ConsoleApp2.csproj.AssemblyReference.cache
+E:\Computer Science\DEPI\c#\IDE\ConsoleApp2\obj\Debug\ConsoleApp2.csproj.CoreCompileInputs.cache
+E:\Computer Science\DEPI\c#\IDE\ConsoleApp2\obj\Debug\ConsoleApp2.exe
+E:\Computer Science\DEPI\c#\IDE\ConsoleApp2\obj\Debug\ConsoleApp2.pdb
